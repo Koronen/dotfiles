@@ -31,14 +31,14 @@ fi
 case "$ID" in
   "alpine")
     $sudo apk update
-    $sudo apk add curl git rcm vim
+    $sudo apk add ca-certificates curl git rcm vim
     ;;
   "debian" | "ubuntu")
     $sudo apt-get update
-    $sudo apt-get install --yes --no-install-recommends curl git rcm vim vim-ctrlp vim-solarized
+    $sudo apt-get install --yes --no-install-recommends ca-certificates curl git rcm vim vim-ctrlp vim-solarized
     ;;
   "fedora")
-    $sudo dnf install curl git rcm vim vim-ctrlp
+    $sudo dnf install ca-certificates curl git rcm vim vim-ctrlp
     ;;
   *)
     echo "Unsupported environment" >&2
