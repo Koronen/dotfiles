@@ -1,8 +1,8 @@
-amends "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Config.pkl"
+amends "hk:/Config.pkl"
 
-import "package://github.com/jdx/hk/releases/download/v2.15.0/hk@2.15.0#/Builtins.pkl"
+import "hk:/Builtins.pkl"
 
-min_hk_version = "2.0.0"
+min_hk_version = "2.15.0"
 
 local shell_match_any =
   List(
